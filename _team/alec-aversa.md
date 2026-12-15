@@ -36,8 +36,17 @@ His research focuses on hardware security and electronic design automation (EDA)
 - **Deep Representation Learning for Electronic Design Automation.**
   P. Shrestha, S. Phatharodom, A. Aversa, D. Blankenship, Z. Wu, I. Savidis. *arXiv:2505.02105*, 2025. **Preprint.**
   [[PDF]]({{ '/assets/pdf/preprints/2505.02105v1.pdf' | relative_url }})
+- **Avoiding Malicious Nodes of a 3-D NoC with Security-Aware Priority-Based Routing.**
+  A. Aversa, H. I. Reefat, N. Karimi, I. Savidis. *GLSVLSI*, 2025.
+  [[DOI]](https://doi.org/10.1145/3716368.3735242)
+- **TARN: Trust Aware Routing to Enhance Security in 3D Network-on-Chips.**
+  H. I. Reefat, A. Aversa, I. Savidis, N. Karimi. *DATE*, 2025.
+  [[DOI]](https://doi.org/10.23919/DATE64628.2025.10992948)
 - **EDA-schema: A graph datamodel schema and open dataset for digital design automation.**
   P. Shrestha, A. Aversa, S. Phatharodom, I. Savidis. *GLSVLSI*, 2024. **Best Paper Award.**
   [[PDF]]({{ '/assets/pdf/conferences/GLSVLSI_2024-EDA-schema.pdf' | relative_url }})
+- **Harnessing Heterogeneity for Targeted Attacks on 3-D ICs.**
+  A. Aversa, I. Savidis. *GLSVLSI*, 2024.
+  [[DOI]](https://doi.org/10.1145/3649476.3660385)
 
 → **[All publications]({{ '/publications/' | relative_url }})**
