@@ -7,4 +7,37 @@ importance: 4
 category: phd
 ---
 
-Alec Aversa received the B.Sc. degree in both computer science and mathematics with a minor in statistics from Misericordia University, Dallas, PA, USA, in 2020. He received the M.Sc. in computer engineering from Drexel University, Philadelphia, PA, USA, in 2023. He is currently a Ph.D. candidate in the Department of Electrical and Computer Engineering at Drexel University, where he conducts research in the Integrated Circuits and Electronics (ICE) Design and Analysis Laboratory. His current research focuses are design obfuscation and logic locking, electronic design automation for machine learning and 3D circuits, and security implications of 2.5D and 3D heterogeneous mixed-signal circuits.
+Alec Aversa received the B.Sc. degree in computer science and mathematics with a minor in statistics from Misericordia University, Dallas, PA, USA, in 2020. He began his doctoral studies at Drexel University, Philadelphia, PA, USA, in 2022 and received the M.Sc. degree in computer engineering in 2023.
+
+He is currently a Ph.D. candidate in the Department of Electrical and Computer Engineering at Drexel University, conducting research in the Integrated Circuits and Electronics (ICE) Design and Analysis Laboratory under the advisement of Dr. Ioannis Savidis. He previously served as a Journeyman Fellow with the U.S. Army DEVCOM Army Research Laboratory (ARL) and currently provides technical consulting services to TIE.
+
+His research focuses on hardware security and electronic design automation (EDA) for heterogeneous three-dimensional integrated circuits (3-D ICs). His work explores secure network-on-chip architectures, security-aware circuit partitioning, and the integration of programmable and application-specific hardware. His additional research interests include design obfuscation, logic locking, and the development of open data infrastructure and methodologies for machine learning in electronic design automation.
+
+## Research interests
+
+- Hardware security and trust in heterogeneous 2.5-D and 3-D integrated circuits
+- Security-aware network-on-chip (NoC) architectures and routing methodologies
+- Secure circuit partitioning and heterogeneous ASIC–FPGA integration
+- Design obfuscation, logic locking, and resistance to reverse engineering
+- Open data models, datasets, and benchmarks for machine learning in EDA, through the [EDA-Schema]({{ '/eda-schema/' | relative_url }}) effort
+- Academic reference design flows and shared EDA research infrastructure, including contributions to the IEEE CEDA DATC Robust Design Flow
+
+## Publications
+
+- **2026 Extensions of IEEE CEDA DATC's Robust Design Flow and Other Activities.**
+  A. Aversa, D. Chinnery, A. Ghose, A. Jain, A. Johnson, Y. Kothari, J. Lee, Y. Liu, et al. *ICCAD*, 2026. **Invited.**
+  [[PDF]]({{ '/assets/pdf/conferences/ICCAD_2026-DATC-RDF.pdf' | relative_url }})
+- **EDA-Schema-V2: A Multimodal Schema, Open Datasets, and Benchmarks for Machine Learning in Digital Physical Design.**
+  P. Shrestha, A. Aversa, I. Savidis. *arXiv:2605.06952*, 2026. **Preprint.**
+  [[PDF]]({{ '/assets/pdf/preprints/2605.06952v1.pdf' | relative_url }})
+- **EDA-Schema-V2: A Multimodal Schema, Open Datasets, and Benchmarks for Machine Learning in Digital Physical Design.**
+  P. Shrestha, A. Aversa, I. Savidis. *Si2 Logic Block Composition (LBC) Extend & Expand Working Group*, 2026. **Presentation.**
+  [[PDF]]({{ '/assets/pdf/presentations/Si2_LBC-EDA-schema-V2.pdf' | relative_url }})
+- **Deep Representation Learning for Electronic Design Automation.**
+  P. Shrestha, S. Phatharodom, A. Aversa, D. Blankenship, Z. Wu, I. Savidis. *arXiv:2505.02105*, 2025. **Preprint.**
+  [[PDF]]({{ '/assets/pdf/preprints/2505.02105v1.pdf' | relative_url }})
+- **EDA-schema: A graph datamodel schema and open dataset for digital design automation.**
+  P. Shrestha, A. Aversa, S. Phatharodom, I. Savidis. *GLSVLSI*, 2024. **Best Paper Award.**
+  [[PDF]]({{ '/assets/pdf/conferences/GLSVLSI_2024-EDA-schema.pdf' | relative_url }})
+
+→ **[All publications]({{ '/publications/' | relative_url }})**
