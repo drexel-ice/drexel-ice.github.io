@@ -7,16 +7,20 @@ importance: 4
 category: phd
 ---
 
-Alec Aversa received the B.Sc. degree in both computer science and mathematics with a minor in statistics from Misericordia University, Dallas, PA, USA, in 2020. He received the M.Sc. in computer engineering from Drexel University, Philadelphia, PA, USA, in 2023. He is currently a Ph.D. candidate in the Department of Electrical and Computer Engineering at Drexel University, where he conducts research in the Integrated Circuits and Electronics (ICE) Design and Analysis Laboratory.
+Alec Aversa received the B.Sc. degree in computer science and mathematics with a minor in statistics from Misericordia University, Dallas, PA, USA, in 2020. He began his doctoral studies at Drexel University, Philadelphia, PA, USA, in 2022 and received the M.Sc. degree in computer engineering in 2023.
+
+He is currently a Ph.D. candidate in the Department of Electrical and Computer Engineering at Drexel University, conducting research in the Integrated Circuits and Electronics (ICE) Design and Analysis Laboratory under the advisement of Dr. Ioannis Savidis. He previously served as a Journeyman Fellow with the U.S. Army DEVCOM Army Research Laboratory (ARL) and currently provides technical consulting services to TIE.
+
+His research focuses on hardware security and electronic design automation (EDA) for heterogeneous three-dimensional integrated circuits (3-D ICs). His work explores secure network-on-chip architectures, security-aware circuit partitioning, and the integration of programmable and application-specific hardware. His additional research interests include design obfuscation, logic locking, and the development of open data infrastructure and methodologies for machine learning in electronic design automation.
 
 ## Research interests
 
-- Open data models, datasets, and benchmarks for machine learning in physical design,
-  through the [EDA-Schema]({{ '/eda-schema/' | relative_url }}) effort
-- Design obfuscation and logic locking
-- Security implications of 2.5-D and 3-D heterogeneous mixed-signal integration
-- Academic reference design flows and shared research infrastructure, as a contributor to the
-  IEEE CEDA DATC Robust Design Flow
+- Hardware security and trust in heterogeneous 2.5-D and 3-D integrated circuits
+- Security-aware network-on-chip (NoC) architectures and routing methodologies
+- Secure circuit partitioning and heterogeneous ASIC–FPGA integration
+- Design obfuscation, logic locking, and resistance to reverse engineering
+- Open data models, datasets, and benchmarks for machine learning in EDA, through the [EDA-Schema]({{ '/eda-schema/' | relative_url }}) effort
+- Academic reference design flows and shared EDA research infrastructure, including contributions to the IEEE CEDA DATC Robust Design Flow
 
 ## Publications
 
