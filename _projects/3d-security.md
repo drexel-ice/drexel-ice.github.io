@@ -3,12 +3,13 @@ layout: page
 title: Hardware Security Vulnerabilities in Heterogeneous 3-D Integrated Circuits
 dropdown_label: Heterogeneous 3-D IC Security
 dropdown_children:
-  - title: Physical Side Channels
+  - title: Physical Side-Channel Vulnerabilities
     permalink: /3d-physical-security/
   - title: 3-D NoC Security
     permalink: /3d-noc-security/
-description: What can one die learn about another through physical proximity or through the packets it carries?
-img: assets/img/projects/3d-security/stack.svg
+permalink: /projects/3d-security/
+description: Characterizing security risks introduced by heterogeneous integration and developing security-aware design methodologies for three-dimensional integrated circuits.
+img: assets/img/projects/3d-security/heterogeneous-integration.png
 importance: 4
 category: active
 research_area: hardware-security
@@ -16,35 +17,40 @@ toc:
   sidebar: left
 ---
 
-A heterogeneous 3-D integrated circuit stacks dies built with different technologies.
-A designer might use a fast logic die to move data between slower tiers. If that die
-comes from an untrusted supplier, two questions arise. Can it observe activity on a
-neighboring die even when the two exchange no data? When it carries traffic, which
-packets pass through its routers?
+Heterogeneous three-dimensional integrated circuits (3-D ICs) combine dies fabricated at different technology nodes or with different functional capabilities within a single vertical stack. This approach provides opportunities to improve performance, energy efficiency, integration density, and functionality. However, it also introduces security challenges associated with physical proximity, inter-die communication, and the integration of dies from manufacturing facilities with different levels of trust.
+
+Research at the ICE Laboratory investigates these vulnerabilities and develops design methodologies that account for the trustworthiness of heterogeneous components. The objective is to preserve the advantages of heterogeneous integration while limiting the opportunities for malicious circuitry to observe or disrupt system operation.
 
 <div class="row justify-content-sm-center">
-    <div class="col-sm-12 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/projects/3d-security/stack.svg" alt="Stacked dies with magnetic coupling at left and a packet path across tiers at right." title="A neighboring die can sense activity across a physical gap" class="img-fluid rounded z-depth-1" zoomable=true %}
-    </div>
+  <div class="col-sm-12 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/projects/3d-security/heterogeneous-integration.png" alt="Three stacked integrated circuits illustrating homogeneous integration, process-node heterogeneity, and functional heterogeneity." title="Configurations of 3-D integrated circuits" class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
 </div>
 <div class="caption">
-    A neighboring die can sense activity across a physical gap. A router sees the packets that travel through it.
+  Homogeneous, process-node heterogeneous, and functionally heterogeneous 3-D IC configurations (Aversa and Savidis, GLSVLSI 2024).
 </div>
 
-## [Physical side channels]({{ '/3d-physical-security/' | relative_url }})
+## Research directions
 
-In the **GLSVLSI 2024** study, [Alec Aversa]({{ '/team/alec-aversa/' | relative_url }})
-and Ioannis Savidis investigated how a sensor on one die could pick up the magnetic
-field produced by switching activity on another. The study also examined how heat
-in the stack could power the sensor.
+### Physical side-channel vulnerabilities
 
-## [Security-aware routing in 3-D networks-on-chip]({{ '/3d-noc-security/' | relative_url }})
+The close physical proximity of stacked dies creates coupling mechanisms that are not captured by an analysis of logical interfaces alone. Our GLSVLSI 2024 research examines the feasibility of non-invasive electromagnetic sensing across adjacent dies and the implications of local energy harvesting for the detection of malicious circuitry. The study motivates security analysis that considers the physical as well as the logical interactions between dies.
 
-The **GLSVLSI 2025** study led by Aversa asked when a packet should bypass a faster,
-untrusted tier. The routing algorithm gives sensitive traffic preference on trusted
-paths. Its evaluation measures how often packets traverse untrusted routers and
-what that choice costs in latency and power.
+→ **[Physical Side-Channel Vulnerabilities in Heterogeneous 3-D ICs]({{ '/3d-physical-security/' | relative_url }})**
 
-The two studies address different design decisions. Changing a packet's route
-can limit which routers handle it. The physical coupling between neighboring dies
-remains even if no packets travel between them.
+### Security-aware routing in 3-D networks-on-chip
+
+Communication in a heterogeneous 3-D network-on-chip (NoC) can traverse dies that differ in both performance and manufacturing trust. Our research explores how routing decisions can limit the traversal of potentially compromised resources by sensitive packets while preserving the performance benefits of heterogeneous integration. Published work on priority-based routing is complemented by ongoing research on packet exposure-aware routing.
+
+→ **[Security-Aware Routing in Heterogeneous 3-D Networks-on-Chip]({{ '/3d-noc-security/' | relative_url }})**
+
+## Research perspective
+
+These projects address distinct security mechanisms. Physical side channels arise from interactions between neighboring dies even in the absence of intentional communication; routing security addresses the resources through which packets are transmitted. Both motivate incorporating security into the architectural and physical design decisions made during heterogeneous integration. Routing countermeasures should not be interpreted as mitigation of electromagnetic side channels.
+
+## Selected publications
+
+- A. Aversa and I. Savidis, [Harnessing Heterogeneity for Targeted Attacks on 3-D ICs](https://doi.org/10.1145/3649476.3660385), GLSVLSI, 2024.
+- A. Aversa, H. I. Reefat, N. Karimi, and I. Savidis, [Avoiding Malicious Nodes of a 3-D NoC with Security-Aware Priority-Based Routing](https://doi.org/10.1145/3716368.3735242), GLSVLSI, 2025.
+
+Research contact: [Alec Aversa]({{ '/team/alec-aversa/' | relative_url }}) · [All laboratory publications]({{ '/publications/' | relative_url }})
