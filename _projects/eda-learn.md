@@ -196,8 +196,9 @@ checked rather than taken on trust.
 ### Open data, schema, and benchmarks
 
 - **EDA-Schema-V2: A Multimodal Schema, Open Datasets, and Benchmarks for Machine Learning in Digital Physical Design.**
-  P. Shrestha, A. Aversa, I. Savidis. *arXiv:2605.06952*, 2026.
-  [[PDF]]({{ '/assets/pdf/preprints/2605.06952v1.pdf' | relative_url }})
+  P. Shrestha, A. Aversa, I. Savidis. *arXiv:2605.06952*, 2026. **Accepted** for publication in
+  *ACM Transactions on Design Automation of Electronic Systems (TODAES)*; final publication pending.
+  [[arXiv]](https://arxiv.org/abs/2605.06952) [[PDF]]({{ '/assets/pdf/preprints/2605.06952v1.pdf' | relative_url }})
 - **EDA-Schema: A Graph Datamodel Schema and Open Dataset for Digital Design Automation.**
   P. Shrestha, A. Aversa, S. Phatharodom, I. Savidis. *GLSVLSI*, 2024. **Best Paper Award.**
   [[PDF]]({{ '/assets/pdf/conferences/GLSVLSI_2024-EDA-schema.pdf' | relative_url }})

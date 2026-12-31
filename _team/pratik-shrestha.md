@@ -37,8 +37,9 @@ locking. I received my B.E. in Computer Engineering from Kathmandu University in
   A. Aversa, D. Chinnery, A. Ghose, A. Jain, A. Johnson, Y. Kothari, J. Lee, Y. Liu, et al. *ICCAD*, 2026. **Invited.**
   [[PDF]]({{ '/assets/pdf/conferences/ICCAD_2026-DATC-RDF.pdf' | relative_url }})
 - **EDA-Schema-V2: A Multimodal Schema, Open Datasets, and Benchmarks for Machine Learning in Digital Physical Design.**
-  P. Shrestha, A. Aversa, I. Savidis. *arXiv:2605.06952*, 2026.
-  [[PDF]]({{ '/assets/pdf/preprints/2605.06952v1.pdf' | relative_url }})
+  P. Shrestha, A. Aversa, I. Savidis. *arXiv:2605.06952*, 2026. **Accepted** for publication in
+  *ACM Transactions on Design Automation of Electronic Systems (TODAES)*; final publication pending.
+  [[arXiv]](https://arxiv.org/abs/2605.06952) [[PDF]]({{ '/assets/pdf/preprints/2605.06952v1.pdf' | relative_url }})
 - **Differentiable Graph Neural Networks for Wirelength Estimation.**
   Z. Wu, P. Shrestha, S. Phatharodom, I. Savidis. *ISCAS*, 2025.
   [[PDF]]({{ '/assets/pdf/conferences/ISCAS_2025-differentiable.pdf' | relative_url }})
