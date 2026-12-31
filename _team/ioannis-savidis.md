@@ -32,7 +32,7 @@ Education: University of Rochester, Ph.D. Electrical and Computer Engineering (D
 ## Publications
 
 As principal investigator of the ICE Lab, I am an author on the great majority of the lab's
-publications — 24 journal articles, 77 conference papers, a book and a book chapter, together
+publications — 24 journal articles, 80 conference papers, a book and a book chapter, together
 with preprints, tutorials, and invited presentations.
 
 → **[All publications]({{ '/publications/' | relative_url }})**
