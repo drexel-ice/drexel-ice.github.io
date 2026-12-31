@@ -9,7 +9,7 @@ scholar: https://scholar.google.com/citations?user=Wmv1mDUAAAAJ
 orcid: https://orcid.org/0000-0001-9432-5073
 ---
 
-Alec Aversa received the B.Sc. degree in computer science and mathematics with a minor in statistics from Misericordia University, Dallas, PA, USA, in 2020, graduating as valedictorian. He began his doctoral studies at Drexel University, Philadelphia, PA, USA, in 2022 and received the M.Sc. degree in computer engineering in 2023.
+Alec Aversa received the B.Sc. degree in computer science and mathematics with a minor in statistics from Misericordia University, Dallas, PA, USA, in 2020, graduating as valedictorian. He began graduate studies at Drexel University, Philadelphia, PA, USA, in 2021, entered the Ph.D. program in 2022, and received the M.Sc. degree in computer engineering in 2023.
 
 He is currently a Ph.D. candidate in the Department of Electrical and Computer Engineering at Drexel University, conducting research in the Integrated Circuits and Electronics (ICE) Design and Analysis Laboratory under the advisement of Dr. Ioannis Savidis. He previously served as a Journeyman Fellow with the U.S. Army DEVCOM Army Research Laboratory (ARL) from 2025 to 2026 and currently provides technical consulting services to the Texas Institute for Electronics (TIE).
 
@@ -26,16 +26,20 @@ His research focuses on hardware security and electronic design automation (EDA)
 
 ## Projects
 
-- **[Heterogeneous 3-D IC Security]({{ '/projects/3d-security/' | relative_url }})** — security
-  risks that arise when dies with different technologies and levels of trust share one stack.
-  - [Physical side-channel vulnerabilities]({{ '/3d-physical-security/' | relative_url }}):
-    electromagnetic sensing and local energy harvesting between adjacent dies.
-  - [3-D NoC security]({{ '/3d-noc-security/' | relative_url }}): routing that limits the exposure
-    of sensitive packets to potentially compromised dies.
-- **[EDA-Learn]({{ '/projects/eda-learn/' | relative_url }})** — an open research ecosystem for
-  reproducible machine learning in EDA, including the EDA-Schema data model and datasets.
-- **[Hardware Security & Trust]({{ '/research/hardware-security/' | relative_url }})** — the
-  laboratory's broader research on preventing and detecting hardware attacks.
+- **[Heterogeneous 3-D IC Security]({{ '/projects/3d-security/' | relative_url }}):** Investigating
+  security vulnerabilities introduced by heterogeneous integration and developing security-aware
+  design methodologies.
+  - [Physical Side-Channel Vulnerabilities]({{ '/3d-physical-security/' | relative_url }}):
+    Investigating non-invasive electromagnetic sensing between adjacent dies and local energy
+    harvesting within heterogeneous 3-D ICs.
+  - [3-D NoC Security]({{ '/3d-noc-security/' | relative_url }}): Developing security-aware routing
+    methodologies that limit packet exposure to potentially compromised dies while preserving
+    network performance.
+- **[EDA-Learn]({{ '/projects/eda-learn/' | relative_url }}):** Contributions to open data models,
+  datasets, and benchmarks for reproducible machine learning in electronic design automation,
+  including EDA-Schema.
+- **[Hardware Security & Trust]({{ '/research/hardware-security/' | relative_url }}):** Circuit
+  obfuscation, sequential logic locking, and secure heterogeneous ASIC–FPGA integration.
 
 ## Publications
 
@@ -43,8 +47,9 @@ His research focuses on hardware security and electronic design automation (EDA)
   A. Aversa, D. Chinnery, A. Ghose, A. Jain, A. Johnson, Y. Kothari, J. Lee, Y. Liu, et al. *ICCAD*, 2026. **Invited.**
   [[PDF]]({{ '/assets/pdf/conferences/ICCAD_2026-DATC-RDF.pdf' | relative_url }})
 - **EDA-Schema-V2: A Multimodal Schema, Open Datasets, and Benchmarks for Machine Learning in Digital Physical Design.**
-  P. Shrestha, A. Aversa, I. Savidis. *arXiv:2605.06952*, 2026. **Preprint.**
-  [[PDF]]({{ '/assets/pdf/preprints/2605.06952v1.pdf' | relative_url }})
+  P. Shrestha, A. Aversa, I. Savidis. *arXiv:2605.06952*, 2026. **Accepted** for publication in
+  *ACM Transactions on Design Automation of Electronic Systems (TODAES)*; final publication pending.
+  [[arXiv]](https://arxiv.org/abs/2605.06952) [[PDF]]({{ '/assets/pdf/preprints/2605.06952v1.pdf' | relative_url }})
 - **Deep Representation Learning for Electronic Design Automation.**
   P. Shrestha, S. Phatharodom, A. Aversa, D. Blankenship, Z. Wu, I. Savidis. *arXiv:2505.02105*, 2025. **Preprint.**
   [[PDF]]({{ '/assets/pdf/preprints/2505.02105v1.pdf' | relative_url }})
@@ -71,10 +76,11 @@ His research focuses on hardware security and electronic design automation (EDA)
 
 ## Experience
 
-- **Technical Consultant**, Texas Institute for Electronics (TIE) — current.
-- **Journeyman Fellow**, DEVCOM Army Research Laboratory (ARL) — 2025 to 2026.
+- **Technical Consultant**, Texas Institute for Electronics (TIE) — 2026–Present.
+- **Journeyman Fellow**, DEVCOM Army Research Laboratory (ARL) — 2025–2026.
   Research on secure heterogeneous 3-D IC architectures, ASIC–FPGA integration, circuit
-  partitioning, and design obfuscation.
+  partitioning, and design obfuscation. Designed and validated a fabricated 12 nm FinFET security
+  test vehicle implementing sequential logic-locking and obfuscation techniques.
 
 ## Selected honors
 
