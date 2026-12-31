@@ -372,5 +372,12 @@
     "deployed_at": "2026-12-31T16:09:14.397253+00:00",
     "workflow_run_id": 52996255490,
     "changed_files": []
+  },
+  {
+    "tag": "site-snapshot/2026-12-31T172835Z",
+    "commit": "83650e63e9d80c8781ba2d0ad4d02b7eb17e4b69",
+    "deployed_at": "2026-12-31T17:28:37.021722+00:00",
+    "workflow_run_id": 53007992173,
+    "changed_files": []
   }
 ]
