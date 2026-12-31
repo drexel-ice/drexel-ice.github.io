@@ -9,7 +9,7 @@ category: phd
 
 Alec Aversa received the B.Sc. degree in computer science and mathematics with a minor in statistics from Misericordia University, Dallas, PA, USA, in 2020. He began his doctoral studies at Drexel University, Philadelphia, PA, USA, in 2022 and received the M.Sc. degree in computer engineering in 2023.
 
-He is currently a Ph.D. candidate in the Department of Electrical and Computer Engineering at Drexel University, conducting research in the Integrated Circuits and Electronics (ICE) Design and Analysis Laboratory under the advisement of Dr. Ioannis Savidis. He previously served as a Journeyman Fellow with the U.S. Army DEVCOM Army Research Laboratory (ARL) and currently provides technical consulting services to TIE.
+He is currently a Ph.D. candidate in the Department of Electrical and Computer Engineering at Drexel University, conducting research in the Integrated Circuits and Electronics (ICE) Design and Analysis Laboratory under the advisement of Dr. Ioannis Savidis. He previously served as a Journeyman Fellow with the U.S. Army DEVCOM Army Research Laboratory (ARL) and currently provides technical consulting services to the Texas Institute for Electronics (TIE).
 
 His research focuses on hardware security and electronic design automation (EDA) for heterogeneous three-dimensional integrated circuits (3-D ICs). His work explores secure network-on-chip architectures, security-aware circuit partitioning, and the integration of programmable and application-specific hardware. His additional research interests include design obfuscation, logic locking, and the development of open data infrastructure and methodologies for machine learning in electronic design automation.
 
