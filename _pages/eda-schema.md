@@ -188,6 +188,8 @@ If you use these datasets or benchmarks, please cite:
   journal = {arXiv preprint arXiv:2605.06952},
   pages   = {1--39},
   year    = {2026},
-  month   = {May}
+  month   = {May},
+  note    = {Accepted for publication in ACM Transactions on
+             Design Automation of Electronic Systems (TODAES)}
 }
 ```
