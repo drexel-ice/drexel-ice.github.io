@@ -272,6 +272,16 @@ html[data-theme="dark"] {
       padding: 0.4rem;
     }
 
+    // The 3-D security figures are diagrams too, but raster ones. Match the
+    // folder name alone: PurgeCSS splits URLs at "/" and ".", so a selector
+    // whose value contains either is stripped from the deployed stylesheet.
+    figure img[src*="3d-security"] {
+      object-fit: contain;
+      object-position: center;
+      background-color: #fff;
+      padding: 0.4rem;
+    }
+
     .card-title {
       display: -webkit-box;
       -webkit-line-clamp: 3;
