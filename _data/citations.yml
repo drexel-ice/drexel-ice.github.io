@@ -1,10 +1,10 @@
 metadata:
-  last_updated: '2026-07-17'
+  last_updated: '2026-12-31'
 papers:
   qe9QgMZUjAMC:-FonjvnnhkoC:
     citations: 55
   qe9QgMZUjAMC:-mN3Mh-tlDkC:
-    citations: 0
+    citations: 3
   qe9QgMZUjAMC:0CzhzZyukY4C:
     citations: 0
   qe9QgMZUjAMC:0KyAp5RtaNEC:
@@ -16,9 +16,9 @@ papers:
   qe9QgMZUjAMC:1taIhTC69MYC:
     citations: 1
   qe9QgMZUjAMC:2VqYfGB8ITEC:
-    citations: 12
+    citations: 14
   qe9QgMZUjAMC:2osOgNQ5qMEC:
-    citations: 99
+    citations: 102
   qe9QgMZUjAMC:2tRrZ1ZAMYUC:
     citations: 0
   qe9QgMZUjAMC:3NQIlFlcGxIC:
@@ -36,17 +36,19 @@ papers:
   qe9QgMZUjAMC:4xDN1ZYqzskC:
     citations: 0
   qe9QgMZUjAMC:5icHVeHT4IsC:
-    citations: 19
+    citations: 25
   qe9QgMZUjAMC:5qfkUJPXOUwC:
     citations: 0
   qe9QgMZUjAMC:6ZxmRoH8BuwC:
     citations: 4
+  qe9QgMZUjAMC:6bLC7aUMtPcC:
+    citations: 0
   qe9QgMZUjAMC:6yz0xqPARnAC:
-    citations: 14
+    citations: 16
   qe9QgMZUjAMC:7BrZ7Jt4UNcC:
-    citations: 1
+    citations: 2
   qe9QgMZUjAMC:7H_MAutzIkAC:
-    citations: 1
+    citations: 2
   qe9QgMZUjAMC:7Hz3ACDFbsoC:
     citations: 2
   qe9QgMZUjAMC:7wO8s98CvbsC:
@@ -56,27 +58,29 @@ papers:
   qe9QgMZUjAMC:8d8msizDQcsC:
     citations: 7
   qe9QgMZUjAMC:8xutWZnSdmoC:
-    citations: 8
+    citations: 9
   qe9QgMZUjAMC:9c2xU6iGI7YC:
-    citations: 3
+    citations: 4
   qe9QgMZUjAMC:9pM33mqn1YgC:
     citations: 0
   qe9QgMZUjAMC:9yKSN-GCB0IC:
-    citations: 112
+    citations: 115
   qe9QgMZUjAMC:AHdEip9mkN0C:
     citations: 0
   qe9QgMZUjAMC:ALROH1vI_8AC:
+    citations: 0
+  qe9QgMZUjAMC:Ade32sEp0pkC:
     citations: 0
   qe9QgMZUjAMC:Ak0FvsSvgGUC:
     citations: 7
   qe9QgMZUjAMC:Aul-kAQHnToC:
     citations: 5
   qe9QgMZUjAMC:BJbdYPG6LGMC:
-    citations: 10
+    citations: 13
   qe9QgMZUjAMC:BUYA1_V_uYcC:
     citations: 10
   qe9QgMZUjAMC:Bg7qf7VwUHIC:
-    citations: 17
+    citations: 23
   qe9QgMZUjAMC:Br1UauaknNIC:
     citations: 0
   qe9QgMZUjAMC:BzfGm06jWhQC:
@@ -85,14 +89,16 @@ papers:
     citations: 1
   qe9QgMZUjAMC:CaZNVDsoPx4C:
     citations: 3
+  qe9QgMZUjAMC:CdxZDUztZiMC:
+    citations: 2
   qe9QgMZUjAMC:ClCfbGk0d_YC:
     citations: 2
   qe9QgMZUjAMC:DJbcl8HfkQkC:
     citations: 1
   qe9QgMZUjAMC:DUooU5lO8OsC:
-    citations: 19
+    citations: 20
   qe9QgMZUjAMC:Dip1O2bNi0gC:
-    citations: 521
+    citations: 540
   qe9QgMZUjAMC:Ehil0879vHcC:
     citations: 3
   qe9QgMZUjAMC:F1b5ZUV5XREC:
@@ -108,17 +114,17 @@ papers:
   qe9QgMZUjAMC:GtLg2Ama23sC:
     citations: 7
   qe9QgMZUjAMC:HIFyuExEbWQC:
-    citations: 20
+    citations: 22
   qe9QgMZUjAMC:HbR8gkJAVGIC:
     citations: 7
   qe9QgMZUjAMC:HeT0ZceujKMC:
-    citations: 1
+    citations: 0
   qe9QgMZUjAMC:HtS1dXgVpQUC:
-    citations: 20
+    citations: 22
   qe9QgMZUjAMC:ILKRHgRFtOwC:
     citations: 6
   qe9QgMZUjAMC:IRz6iEL74y4C:
-    citations: 8
+    citations: 10
   qe9QgMZUjAMC:IUKN3-7HHlwC:
     citations: 0
   qe9QgMZUjAMC:IaI1MmNe2tcC:
@@ -133,12 +139,14 @@ papers:
     citations: 44
   qe9QgMZUjAMC:LO7wyVUgiFcC:
     citations: 4
+  qe9QgMZUjAMC:LPtt_HFRSbwC:
+    citations: 0
   qe9QgMZUjAMC:LdasjJ6CEcoC:
     citations: 0
   qe9QgMZUjAMC:LgRImbQfgY4C:
-    citations: 9
+    citations: 11
   qe9QgMZUjAMC:LhH-TYMQEocC:
-    citations: 3
+    citations: 4
   qe9QgMZUjAMC:LkGwnXOMwfcC:
     citations: 0
   qe9QgMZUjAMC:M7yex6snE4oC:
@@ -156,35 +164,37 @@ papers:
   qe9QgMZUjAMC:OP4eGU-M3BUC:
     citations: 0
   qe9QgMZUjAMC:OR75R8vi5nAC:
-    citations: 18
+    citations: 19
   qe9QgMZUjAMC:OTTXONDVkokC:
     citations: 0
   qe9QgMZUjAMC:OcBU2YAGkTUC:
     citations: 3
   qe9QgMZUjAMC:PVgj2kMGcgYC:
-    citations: 20
+    citations: 23
   qe9QgMZUjAMC:PYBJJbyH-FwC:
-    citations: 0
+    citations: 1
   qe9QgMZUjAMC:PaBasH6fAo0C:
     citations: 1
   qe9QgMZUjAMC:PoWvk5oyLR8C:
-    citations: 15
+    citations: 17
   qe9QgMZUjAMC:QD3KBmkZPeQC:
     citations: 0
   qe9QgMZUjAMC:QYdC8u9Cj1oC:
     citations: 0
   qe9QgMZUjAMC:Ri6SYOTghG4C:
-    citations: 3
+    citations: 4
   qe9QgMZUjAMC:S16KYo8Pm5AC:
     citations: 3
   qe9QgMZUjAMC:Se3iqnhoufwC:
-    citations: 31
+    citations: 33
+  qe9QgMZUjAMC:SjuI4pbJlxcC:
+    citations: 0
   qe9QgMZUjAMC:Tyk-4Ss8FVUC:
-    citations: 49
+    citations: 51
   qe9QgMZUjAMC:U4n9YNQMCAIC:
     citations: 0
   qe9QgMZUjAMC:UeHWp8X0CEIC:
-    citations: 68
+    citations: 66
   qe9QgMZUjAMC:Ug5p-4gJ2f0C:
     citations: 21
   qe9QgMZUjAMC:VaXvl8Fpj5cC:
@@ -193,12 +203,14 @@ papers:
     citations: 0
   qe9QgMZUjAMC:WC23djZS0W4C:
     citations: 3
+  qe9QgMZUjAMC:WC9gN4BGCRcC:
+    citations: 0
   qe9QgMZUjAMC:WF5omc3nYNoC:
     citations: 2
   qe9QgMZUjAMC:WHdLCjDvYFkC:
-    citations: 2
+    citations: 3
   qe9QgMZUjAMC:WJVC3Jt7v1AC:
-    citations: 10
+    citations: 9
   qe9QgMZUjAMC:WZBGuue-350C:
     citations: 13
   qe9QgMZUjAMC:XUvXOeBm_78C:
@@ -212,11 +224,11 @@ papers:
   qe9QgMZUjAMC:ZzlSgRqYykMC:
     citations: 1
   qe9QgMZUjAMC:_5tno0g5mFcC:
-    citations: 23
+    citations: 25
   qe9QgMZUjAMC:_FM0Bhl9EiAC:
     citations: 4
   qe9QgMZUjAMC:_FxGoFyzp5QC:
-    citations: 68
+    citations: 74
   qe9QgMZUjAMC:_OXeSy2IsFwC:
     citations: 4
   qe9QgMZUjAMC:_axFR9aDTf0C:
@@ -224,7 +236,7 @@ papers:
   qe9QgMZUjAMC:a9-T7VOCCH8C:
     citations: 0
   qe9QgMZUjAMC:artPoR2Yc-kC:
-    citations: 2
+    citations: 4
   qe9QgMZUjAMC:b1wdh0AR-JQC:
     citations: 6
   qe9QgMZUjAMC:bKqednn6t2AC:
@@ -234,29 +246,29 @@ papers:
   qe9QgMZUjAMC:cK4Rrx0J3m0C:
     citations: 0
   qe9QgMZUjAMC:cWzG1nlazyYC:
-    citations: 23
+    citations: 24
   qe9QgMZUjAMC:d1gkVwhDpl0C:
-    citations: 79
+    citations: 83
   qe9QgMZUjAMC:dBIO0h50nwkC:
     citations: 5
   qe9QgMZUjAMC:eQOLeE2rZwMC:
-    citations: 6
+    citations: 7
   qe9QgMZUjAMC:edDO8Oi4QzsC:
     citations: 0
   qe9QgMZUjAMC:epqYDVWIO7EC:
     citations: 29
   qe9QgMZUjAMC:fFSKOagxvKUC:
-    citations: 4
+    citations: 0
   qe9QgMZUjAMC:fbc8zXXH2BUC:
-    citations: 12
+    citations: 17
   qe9QgMZUjAMC:foquWX3nUaYC:
     citations: 8
   qe9QgMZUjAMC:gKiMpY-AVTkC:
     citations: 1
   qe9QgMZUjAMC:gVv57TyPmFsC:
-    citations: 20
+    citations: 25
   qe9QgMZUjAMC:hCrLmN-GePgC:
-    citations: 4
+    citations: 6
   qe9QgMZUjAMC:hqOjcs7Dif8C:
     citations: 8
   qe9QgMZUjAMC:hsZV8lGYWTMC:
@@ -266,7 +278,7 @@ papers:
   qe9QgMZUjAMC:ipzZ9siozwsC:
     citations: 0
   qe9QgMZUjAMC:j7_hQOaDUrUC:
-    citations: 1
+    citations: 2
   qe9QgMZUjAMC:jL-93Qbq4QoC:
     citations: 0
   qe9QgMZUjAMC:jgBuDB5drN8C:
@@ -274,23 +286,23 @@ papers:
   qe9QgMZUjAMC:kVjdVfd2voEC:
     citations: 0
   qe9QgMZUjAMC:kh2fBNsKQNwC:
-    citations: 13
+    citations: 14
   qe9QgMZUjAMC:kw52XkFRtyQC:
     citations: 2
   qe9QgMZUjAMC:lgwcVrK6X84C:
     citations: 2
   qe9QgMZUjAMC:lvd772isFD0C:
-    citations: 1
+    citations: 2
   qe9QgMZUjAMC:mNrWkgRL2YcC:
-    citations: 1
+    citations: 2
   qe9QgMZUjAMC:mlAyqtXpCwEC:
     citations: 0
   qe9QgMZUjAMC:nRpfm8aw39MC:
-    citations: 6
+    citations: 8
   qe9QgMZUjAMC:nVrZBo8bIpAC:
     citations: 2
   qe9QgMZUjAMC:nZcligLrVowC:
-    citations: 21
+    citations: 23
   qe9QgMZUjAMC:nrtMV_XWKgEC:
     citations: 3
   qe9QgMZUjAMC:oNZyr7d5Mn4C:
@@ -304,23 +316,25 @@ papers:
   qe9QgMZUjAMC:q3CdL3IzO_QC:
     citations: 25
   qe9QgMZUjAMC:qjMakFHDy7sC:
-    citations: 46
+    citations: 47
+  qe9QgMZUjAMC:rHJHxKgnXwkC:
+    citations: 0
   qe9QgMZUjAMC:r_AWSJRzSzQC:
-    citations: 9
+    citations: 10
   qe9QgMZUjAMC:sJsF-0ZLhtgC:
     citations: 9
   qe9QgMZUjAMC:sNmaIFBj_lkC:
     citations: 9
   qe9QgMZUjAMC:tH6gc1N1XXoC:
-    citations: 19
+    citations: 22
   qe9QgMZUjAMC:tuHXwOkdijsC:
     citations: 7
   qe9QgMZUjAMC:u-coK7KVo8oC:
     citations: 8
   qe9QgMZUjAMC:u-x6o8ySG0sC:
-    citations: 82
+    citations: 87
   qe9QgMZUjAMC:u5HHmVD_uO8C:
-    citations: 261
+    citations: 269
   qe9QgMZUjAMC:uDGL6kOW6j0C:
     citations: 0
   qe9QgMZUjAMC:uWiczbcajpAC:
@@ -328,19 +342,19 @@ papers:
   qe9QgMZUjAMC:ubry08Y2EpUC:
     citations: 0
   qe9QgMZUjAMC:uc_IGeMz5qoC:
-    citations: 26
+    citations: 31
   qe9QgMZUjAMC:ufrVoPGSRksC:
-    citations: 10
+    citations: 7
   qe9QgMZUjAMC:umqufdRvDiIC:
-    citations: 33
+    citations: 36
   qe9QgMZUjAMC:v1_lew4L6wgC:
     citations: 0
   qe9QgMZUjAMC:vDZJ-YLwNdEC:
-    citations: 1
+    citations: 0
   qe9QgMZUjAMC:vDijr-p_gm4C:
     citations: 0
   qe9QgMZUjAMC:wKETBy42zhYC:
-    citations: 1
+    citations: 4
   qe9QgMZUjAMC:wMgC3FpKEyYC:
     citations: 0
   qe9QgMZUjAMC:xtoqd-5pKcoC:
@@ -358,4 +372,4 @@ papers:
   qe9QgMZUjAMC:zLWjf1WUPmwC:
     citations: 1
   qe9QgMZUjAMC:zYLM7Y9cAGgC:
-    citations: 7
+    citations: 8
