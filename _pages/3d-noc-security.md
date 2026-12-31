@@ -46,7 +46,7 @@ Traditional dimension-order routing (XYZ) traverses the spatial dimensions in se
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-12 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/projects/3d-security/routing-baselines.jpg" alt="Three three-dimensional network routing examples for XYZ, Z-plus XY Z-minus, and ZXYZ routing." title="Heterogeneous routing algorithms" class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid path="assets/img/projects/3d-security/routing-baselines-trimmed.jpg" alt="Three three-dimensional network routing examples for XYZ, Z-plus XY Z-minus, and ZXYZ routing." title="Heterogeneous routing algorithms" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 <div class="caption">

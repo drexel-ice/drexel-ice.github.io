@@ -18,3 +18,5 @@ In addition, considerations unique to 3-D ICs such as increased hot spot formati
 {% include figure.liquid loading="lazy" path="assets/img/research/3d-ics.jpg" title="3-D Integrated Circuits" class="img-fluid rounded z-depth-1" %}
 </div>
 </div>
+
+The security implications of stacking heterogeneous dies are examined in a related project, **[Heterogeneous 3-D IC Security]({{ '/projects/3d-security/' | relative_url }})**, within our hardware security research.
